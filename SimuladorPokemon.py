@@ -1461,11 +1461,361 @@ nidoqueen = Pokemon("Nidoqueen",
                   attacks=[earthpower, earthquake, sludgebomb, poisonjab, icebeam, superpower]
                   )
 
-pokedex = [bulbasaur, ivysaur,venusaur, mega_venusaur,charmander,charmeleon,charizard,mega_charizard_x, mega_charizard_y,squirtle,wartortle,blastoise,mega_blastoise, caterpie, metapod, butterfree, weedle, kakuna, beedrill, mega_beedrill,pidgey, pidgeotto, pidgeot, mega_pidgeot, rattata,alolan_rattata, raticate, alolan_raticate, spearow, fearow,ekans, arbok, pikachu,partner_pikachu, raichu,alolan_raichu, mega_raichu_x, mega_raichu_y, sandshrew, alolan_sandshrew,sandslash, alolan_sandslash, nidoran_f, nidorina, nidoqueen]
+# Pokedex: 032 | Simulator: 046
+nidoran_m = Pokemon("Nidoran♂",
+                  ["Poison"],
+                  stats={
+                      "hp": 46,
+                      "attack": 57,
+                      "defence": 40,
+                      "sp_attack": 40,
+                      "sp_defence": 40,
+                      "speed": 50,
+                  },
+                  attacks=[poisonsting, scratch, bite, rochsmash]
+                  )
+
+# Pokedex: 033 | Simulator: 047
+nidorino = Pokemon("Nidorino",
+                  ["Poison"],
+                  stats={
+                      "hp": 61,
+                      "attack": 72,
+                      "defence": 57,
+                      "sp_attack": 55,
+                      "sp_defence": 55,
+                      "speed": 65,
+                  },
+                  attacks=[poisonsting, poisonfang, poisontail, bite, slash]
+                  )
+
+# Pokedex: 034 | Simulator: 048
+nidoking = Pokemon("Nidoking",
+                  ["Poison", "Ground"],
+                  stats={
+                      "hp": 81,
+                      "attack": 102,
+                      "defence": 77,
+                      "sp_attack": 85,
+                      "sp_defence": 75,
+                      "speed": 85,
+                  },
+                  attacks=[earthquake, earthpower, poisonjab, sludgebomb, megahorn, icebeam]
+                  )
+
+# Pokedex: 035 | Simulator: 049
+clefairy = Pokemon("Clefairy",
+                  ["Fairy"],
+                  stats={
+                      "hp": 70,
+                      "attack": 45,
+                      "defence": 48,
+                      "sp_attack": 60,
+                      "sp_defence": 65,
+                      "speed": 35,
+                  },
+                  attacks=[disarmingvoice, fairywind, magicalleaf, bodyslam, dazzlinggleam]
+                  )
+
+# Pokedex: 036 | Simulator: 050
+clefable = Pokemon("Clefable",
+                  ["Fairy"],
+                  stats={
+                      "hp": 95,
+                      "attack": 70,
+                      "defence": 73,
+                      "sp_attack": 95,
+                      "sp_defence": 90,
+                      "speed": 60,
+                  },
+                  attacks=[moonblast, dazzlinggleam, psychic, flamethrower, icebeam, hypervoice]
+                  )
+
+# Pokedex: 036 | Simulator: 051
+mega_clefable = Pokemon("Mega Clefable",
+                  ["Fairy", "Fly"],
+                  stats={
+                      "hp": 95,
+                      "attack": 80,
+                      "defence": 93,
+                      "sp_attack": 135,
+                      "sp_defence": 110,
+                      "speed": 70,
+                  },
+                  attacks=[moonblast, dazzlinggleam, airslash, hurricane, psychic, flamethrower]
+                  )
+
+# Pokedex: 037 | Simulator: 052
+vulpix = Pokemon("Vulpix",
+                  ["Fire"],
+                  stats={
+                      "hp": 38,
+                      "attack": 41,
+                      "defence": 40,
+                      "sp_attack": 50,
+                      "sp_defence": 65,
+                      "speed": 65,
+                  },
+                  attacks=[ember, firespin, quickattack, flamecharge]
+                  )
+
+# Pokedex: 037 | Simulator: 053
+alolan_vulpix = Pokemon("Alolan Vulpix",
+                  ["Ice"],
+                  stats={
+                      "hp": 38,
+                      "attack": 41,
+                      "defence": 40,
+                      "sp_attack": 50,
+                      "sp_defence": 65,
+                      "speed": 65,
+                  },
+                  attacks=[iceshard, icywind, aurorabeam, quickattack]
+                  )
+
+# Pokedex: 038 | Simulator: 054
+ninetales = Pokemon("Ninetales",
+                  ["Fire"],
+                  stats={
+                      "hp": 73,
+                      "attack": 76,
+                      "defence": 75,
+                      "sp_attack": 81,
+                      "sp_defence": 100,
+                      "speed": 100,
+                  },
+                  attacks=[flamethrower, fireblast, heatwave, extrassensory, darkpulse, quickattack]
+                  )
+
+# Pokedex: 038 | Simulator: 055
+alolan_ninetales = Pokemon("Alolan Ninetales",
+                  ["Ice", "Fairy"],
+                  stats={
+                      "hp": 73,
+                      "attack": 67,
+                      "defence": 75,
+                      "sp_attack": 81,
+                      "sp_defence": 100,
+                      "speed": 109,
+                  },
+                  attacks=[icebeam, blizzard, moonblast, dazzlinggleam, freeze_dry, iceshard]
+                  )
+
+# Pokedex: 039 | Simulator: 056
+jigglypuff = Pokemon("Jigglypuff",
+                  ["Normal", "Fairy"],
+                  stats={
+                      "hp": 115,
+                      "attack": 45,
+                      "defence": 20,
+                      "sp_attack": 45,
+                      "sp_defence": 25,
+                      "speed": 20,
+                  },
+                  attacks=[tackel, disarmingvoice, fairywind, bodyslam, hypervoice]
+                  )
+
+# Pokedex: 040 | Simulator: 057
+wigglytuff = Pokemon("Wigglytuff",
+                  ["Normal", "Fairy"],
+                  stats={
+                      "hp": 140,
+                      "attack": 70,
+                      "defence": 45,
+                      "sp_attack": 85,
+                      "sp_defence": 50,
+                      "speed": 45,
+                  },
+                  attacks=[hypervoice, moonblast, dazzlinggleam, psychic, flamethrower, icebeam]
+                  )
+
+# Pokedex: 041 | Simulator: 058
+zubat = Pokemon("Zubat",
+                  ["Poison", "Fly"],
+                  stats={
+                      "hp": 40,
+                      "attack": 45,
+                      "defence": 35,
+                      "sp_attack": 30,
+                      "sp_defence": 40,
+                      "speed": 55,
+                  },
+                  attacks=[bite, wingattack, poisonsting, aircutter]
+                  )
+
+# Pokedex: 042 | Simulator: 059
+golbat = Pokemon("Golbat",
+                  ["Poison", "Fly"],
+                  stats={
+                      "hp": 75,
+                      "attack": 80,
+                      "defence": 70,
+                      "sp_attack": 65,
+                      "sp_defence": 75,
+                      "speed": 90,
+                  },
+                  attacks=[airslash, poisonfang, wingattack, bite, acrobatics]
+                  )
+
+# Pokedex: 043 | Simulator: 060
+oddish = Pokemon("Oddish",
+                  ["Grass", "Poison"],
+                  stats={
+                      "hp": 45,
+                      "attack": 50,
+                      "defence": 55,
+                      "sp_attack": 75,
+                      "sp_defence": 65,
+                      "speed": 30,
+                  },
+                  attacks=[acid, megadrain, magicalleaf, razorleaf]
+                  )
+
+# Pokedex: 044 | Simulator: 061
+gloom = Pokemon("Gloom",
+                  ["Grass", "Poison"],
+                  stats={
+                      "hp": 60,
+                      "attack": 65,
+                      "defence": 70,
+                      "sp_attack": 85,
+                      "sp_defence": 75,
+                      "speed": 40,
+                  },
+                  attacks=[acid, megadrain, magicalleaf, sludge, razorleaf]
+                  )
+
+# Pokedex: 045 | Simulator: 062
+vileplume = Pokemon("Vileplume",
+                  ["Grass", "Poison"],
+                  stats={
+                      "hp": 75,
+                      "attack": 80,
+                      "defence": 85,
+                      "sp_attack": 110,
+                      "sp_defence": 90,
+                      "speed": 50,
+                  },
+                  attacks=[gigadrain, sludgebomb, sludgewave, energyball, moonblast, magicalleaf]
+                  )
+
+# Pokedex: 046 | Simulator: 063
+paras = Pokemon("Paras",
+                  ["Bug", "Grass"],
+                  stats={
+                      "hp": 35,
+                      "attack": 70,
+                      "defence": 55,
+                      "sp_attack": 45,
+                      "sp_defence": 55,
+                      "speed": 25,
+                  },
+                  attacks=[scratch, bugbite, furrycutter, megadrain]
+                  )
+
+# Pokedex: 047 | Simulator: 064
+parasect = Pokemon("Parasect",
+                  ["Bug", "Grass"],
+                  stats={
+                      "hp": 60,
+                      "attack": 95,
+                      "defence": 80,
+                      "sp_attack": 60,
+                      "sp_defence": 80,
+                      "speed": 30,
+                  },
+                  attacks=[x_scissor, seedbomb, slash, bugbite, megadrain, brickbreak]
+                  )
+
+# Pokedex: 048 | Simulator: 065
+venonat = Pokemon("Venonat",
+                  ["Bug", "Poison"],
+                  stats={
+                      "hp": 60,
+                      "attack": 55,
+                      "defence": 50,
+                      "sp_attack": 40,
+                      "sp_defence": 55,
+                      "speed": 45,
+                  },
+                  attacks=[tackel, poisonsting, psybeam, strugglebug]
+                  )
+
+# Pokedex: 049 | Simulator: 066
+venomoth = Pokemon("Venomoth",
+                  ["Bug", "Poison"],
+                  stats={
+                      "hp": 70,
+                      "attack": 65,
+                      "defence": 60,
+                      "sp_attack": 90,
+                      "sp_defence": 75,
+                      "speed": 90,
+                  },
+                  attacks=[bugbuzz, sludgebomb, psychic, psybeam, signalbeam, silverwind]
+                  )
+
+# Pokedex: 050 | Simulator: 067
+diglett = Pokemon("Diglett",
+                  ["Ground"],
+                  stats={
+                      "hp": 10,
+                      "attack": 55,
+                      "defence": 25,
+                      "sp_attack": 35,
+                      "sp_defence": 45,
+                      "speed": 95,
+                  },
+                  attacks=[scratch, mudshot, bulldoze, ancientpower]
+                  )
+
+# Pokedex: 050 | Simulator: 068
+alolan_diglett = Pokemon("Alolan Diglett",
+                  ["Ground", "Steel"],
+                  stats={
+                      "hp": 10,
+                      "attack": 55,
+                      "defence": 30,
+                      "sp_attack": 35,
+                      "sp_defence": 45,
+                      "speed": 90,
+                  },
+                  attacks=[scratch, mudshot, metalclaw, bulldoze]
+                  )
+
+# Pokedex: 051 | Simulator: 069
+dugtrio = Pokemon("Dugtrio",
+                  ["Ground"],
+                  stats={
+                      "hp": 35,
+                      "attack": 100,
+                      "defence": 50,
+                      "sp_attack": 50,
+                      "sp_defence": 70,
+                      "speed": 120,
+                  },
+                  attacks=[earthquake, drillrun, rockslide, slash, stompingtantrum, stoneedge]
+                  )
+
+# Pokedex: 051 | Simulator: 070
+alolan_dugtrio = Pokemon("Alolan Dugtrio",
+                  ["Ground", "Steel"],
+                  stats={
+                      "hp": 35,
+                      "attack": 100,
+                      "defence": 60,
+                      "sp_attack": 50,
+                      "sp_defence": 70,
+                      "speed": 110,
+                  },
+                  attacks=[earthquake, ironhead, metalclaw, rockslide, slash, highhorsepower]
+                  )
+
+pokedex = [bulbasaur, ivysaur,venusaur, mega_venusaur,charmander,charmeleon,charizard,mega_charizard_x, mega_charizard_y,squirtle,wartortle,blastoise,mega_blastoise, caterpie, metapod, butterfree, weedle, kakuna, beedrill, mega_beedrill,pidgey, pidgeotto, pidgeot, mega_pidgeot, rattata,alolan_rattata, raticate, alolan_raticate, spearow, fearow,ekans, arbok, pikachu,partner_pikachu, raichu,alolan_raichu, mega_raichu_x, mega_raichu_y, sandshrew, alolan_sandshrew,sandslash, alolan_sandslash, nidoran_f, nidorina, nidoqueen,nidoran_m, nidorino, nidoking, clefairy, clefable,mega_clefable, vulpix, alolan_vulpix, ninetales, alolan_ninetales,jigglypuff, wigglytuff, zubat, golbat, oddish,gloom, vileplume, paras, parasect, venonat,venomoth, diglett, alolan_diglett, dugtrio, alolan_dugtrio]
 
 legendaries = []
 
-special_forms = [mega_blastoise,mega_charizard_y,mega_charizard_x, mega_venusaur,mega_beedrill, mega_pidgeot,mega_raichu_x, mega_raichu_y]
+special_forms = [mega_blastoise,mega_charizard_y,mega_charizard_x, mega_venusaur,mega_beedrill, mega_pidgeot,mega_raichu_x, mega_raichu_y,mega_clefable]
 
 
 your_pokedex = [] #Imagine you want to simulate only Swampert vs Pikachu, u dont need to simulate all battles, u Write the pokemons name and them they will be add in this list and a loop will put them fighting, or just the legendaries or special forms

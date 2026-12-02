@@ -1,0 +1,9 @@
+- __UPDATE2.0_BETA__
+
+# An additional 32 Pokémon have been added, bringing the total to 45.
+# A fix was applied to the code text: the phrase "Select -7 to simulate only legendaries and special forms" previously appeared twice; this error has now been corrected.
+# A count of the Pokémon in the Pokédex has been added in the form of a comment.
+
+- __UPDATE2.1_BETA__
+# Pokemon #032-#051 (inclusive) - 25 more pokemons including megas and regional forms or 20 pokemons from pokedex
+# plus Mega Clefable and four Alolan forms. Gigantamax excluded.
